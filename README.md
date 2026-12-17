@@ -1,3 +1,4 @@
 # resume
 This is my resume
-[Nagadevi resume.pdf](https://github.com/Nagavalli615/resume/files/14523945/Nagadevi.resume.pdf)
+[nagadevi_k_.pdf](https://github.com/user-attachments/files/36482343/nagadevi_k_.pdf)
+
